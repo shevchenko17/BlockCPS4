@@ -1,0 +1,75 @@
+@media (min-width: 768px) {
+    .tabs {
+      display:block; 
+    }
+
+    .swaiper{
+      display: grid;
+    }
+  
+    .swiper-wrapper {
+      display: grid; 
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      grid-auto-rows: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+  
+    .swiper-slide {
+      max-width: 224px;
+      max-height: 72px;
+      padding: 16px;
+      border-radius: 6px;
+      border: 1px solid #EAEAEA;
+      background-color: #FFFFFF;
+      align-items: center;
+    }
+
+  .hp{
+    padding: 2px;
+  }
+    
+  
+    .swiper-pagination {
+      display: none ;
+    }
+
+
+  
+    .main_open {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 9px;
+      position: relative; 
+      top:24px;
+      left: 24px;
+      border: none;
+      background: none;
+    }
+  
+
+    .main-button{
+      display: flex;
+    }
+
+    .main_button-text {
+      font-family: 'TT Lakes';
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 24px;
+      letter-spacing: -0.2px;
+      color: #1B1C21;
+    }
+
+    .main-img{
+        transition: transform 0.3s ease; 
+    }
+    
+    .main-img.rotated {
+        transform: rotate(180deg); 
+    }
+    
+  
+    }
+ 

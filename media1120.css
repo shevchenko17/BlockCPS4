@@ -1,0 +1,15 @@
+@media(min-width:1120px){
+
+
+        .swiper {
+          display: grid;
+        }
+      
+        .swiper-wrapper{
+          display: grid;
+          grid-template-columns: repeat(4, 1fr) !important;
+          /* grid-template-rows: repeat(2, 1fr); */
+          gap: 16px;
+        }
+       
+    }
